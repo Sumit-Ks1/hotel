@@ -1,0 +1,13 @@
+# Secrets: never commit the key
+.env
+
+# Files the program creates while it runs
+state.json
+run.log
+events.jsonl
+bookings_raw.json
+NOTICE.txt
+
+# Python cache
+__pycache__/
+*.pyc
